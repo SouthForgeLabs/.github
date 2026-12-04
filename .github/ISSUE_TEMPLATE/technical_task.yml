@@ -1,0 +1,38 @@
+name: 🛠️ Technical task
+description: Refactoring, infrastructure, dependencies, CI/CD or other technical work.
+title: "[Task]: "
+labels: ["task"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Task type
+      options: [Refactoring, Infrastructure, CI/CD, Dependencies, Documentation, Performance, Testing, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What needs to be done and why?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Affected modules, files or services. What is explicitly out of scope?
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of done
+      placeholder: |
+        - [ ] Implementation complete
+        - [ ] Tests passing
+        - [ ] Documentation updated
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks / dependencies
