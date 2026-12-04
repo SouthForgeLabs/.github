@@ -1,0 +1,6 @@
+{
+  "name": "SouthForge Docs CI",
+  "description": "Validates YAML, JSON, TOML and SVG files and checks internal Markdown/HTML links offline. Least-privilege permissions and SHA-pinned actions.",
+  "iconName": "octicon checklist",
+  "categories": ["Markdown", "Continuous integration"]
+}

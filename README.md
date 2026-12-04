@@ -1,5 +1,7 @@
 # .github
 
+[![CI](https://github.com/SouthForgeLabs/.github/actions/workflows/ci.yml/badge.svg)](https://github.com/SouthForgeLabs/.github/actions/workflows/ci.yml)
+
 Official organization profile and community resources for SouthForge Labs.
 
 ## Contents
@@ -12,6 +14,8 @@ Official organization profile and community resources for SouthForge Labs.
 | [`SECURITY.md`](SECURITY.md) | How to report vulnerabilities |
 | [`SUPPORT.md`](SUPPORT.md) | Where to get help |
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | Default issue forms: bug, feature, technical task |
+| [`workflow-templates/`](workflow-templates) | Starter workflows offered when creating Actions in any org repo |
+| [`.github/workflows/ci.yml`](.github/workflows/ci.yml) | CI for this repository |
 | [`.github/pull_request_template.md`](.github/pull_request_template.md) | Default pull request template |
 
 These files act as **defaults** for every repository in the organization that does not define its own version.
